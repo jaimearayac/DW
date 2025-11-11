@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1></h1>
+
+    <select id="selector" onchange="
+        element = document.querySelector('#selector')
+        alert(element.value)
+        body.style.backgroundColor = element.value
+        ">
+            <option value="black">Negro</option>
+            <option value="red">Rojo</option>
+            <option value="blue">Azul</option>
+    </select>
+
+
+    <p>Hola, mi nombre es <span class="nombre">____</span>, mucho gusto</p>
+
+    <p id="p-1"> 0 </p>
+        <button onclick="
+            parrafo = document.querySelector('#p-1')
+            cuenta = Number(parrafo.innerHTML)
+            cuenta = cuenta + 1
+            parrafo.innerHTML = cuenta
+    "> Incrementar </button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
